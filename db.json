@@ -1,0 +1,57 @@
+{
+  "resumes": [
+    {
+      "id": "0d3d",
+      "fullName": "Maxwell",
+      "jobTitle": "Full Stack Web Developer",
+      "location": "Kochi",
+      "email": "merinmathew@example.com",
+      "phone": "+91 9876543210",
+      "github": "https://github.com/merinmathew",
+      "linkedin": "https://www.linkedin.com/in/merinmathew",
+      "porfolio": "https://merinportfolio.dev",
+      "course": "B.Tech in Computer Science Engineering",
+      "college": "St. Joseph's College of Engineering",
+      "university": "APJ Abdul Kalam Technological University",
+      "passoutYear": "2025",
+      "jobType": "Internship",
+      "company": "TCS",
+      "cLocation": "Bangalore",
+      "duration": "Jan 2025 - June 2025",
+      "skills": [
+        "COMMUNICATION",
+        "JAVASCRIPT",
+        "REACT",
+        "ANGULAR",
+        "leadership"
+      ],
+      "summary": "Enthusiastic and detail-oriented Full Stack Developer with a strong foundation in front-end and back-end web technologies. Skilled in building responsive and dynamic web applications using HTML, CSS, JavaScript, React, Node.js, and MongoDB. Passionate about learning new technologies, solving complex problems, and delivering clean, efficient code. Eager to contribute to a dynamic development team and grow as a software professional. "
+    },
+    {
+      "id": "1e93",
+      "fullName": "Max",
+      "jobTitle": "Full Stack Web Developer",
+      "location": "Kochi",
+      "email": "merinmathew@example.com",
+      "phone": "+91 9876543210",
+      "github": "https://github.com/merinmathew",
+      "linkedin": "https://www.linkedin.com/in/merinmathew",
+      "porfolio": "https://merinportfolio.dev",
+      "course": "B.Tech in Computer Science Engineering",
+      "college": "St. Joseph's College of Engineering",
+      "university": "APJ Abdul Kalam Technological University",
+      "passoutYear": "2025",
+      "jobType": "inernship",
+      "company": "TCS",
+      "cLocation": "Bangalore",
+      "duration": "jan 2025 - June 2025",
+      "skills": [
+        "JAVASCRIPT",
+        "REACT",
+        "ANGULAR"
+      ],
+      "summary": "Enthusiastic and detail-oriented Full Stack Developer with a strong foundation in front-end and back-end web technologies. Skilled in building responsive and dynamic web applications using HTML, CSS, JavaScript, React, Node.js, and MongoDB. Passionate about learning new technologies, solving complex problems, and delivering clean, efficient code. Eager to contribute to a dynamic development team and grow as a software professional. "
+    }
+  ],
+  "history": []
+}
